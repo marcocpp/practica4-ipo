@@ -1,0 +1,178 @@
+GESTIÓN DE TÉCNICOS - Práctica 4 IPO (aplicación nº 45)
+=======================================================
+
+EJECUTAR
+  java -jar GestionTecnicos.jar      (o doble clic en el .jar)
+  Requiere Java 11 o superior.
+
+Todo lo que se puede cambiar está en ESTA carpeta, fuera del .jar.
+Nada de lo siguiente necesita recompilar:
+
+  GestionTecnicos.jar   programa (no hace falta tocarlo)
+  idiomas.txt           textos e imágenes de cada idioma
+  tecnicos.tsv          datos de los técnicos
+  img/                  banderas y portadas de cada idioma
+  config.properties     último idioma elegido (se crea solo; se puede borrar)
+
+Los ficheros de texto deben guardarse en UTF-8 (en el Bloc de notas de
+Windows: "Guardar como" > Codificación UTF-8).
+
+
+1. MODIFICAR UN TEXTO
+---------------------
+Abra idiomas.txt, cambie la línea que quiera y guarde. Después, en la
+aplicación: Idioma > Recargar fichero de idiomas (o reinicie el programa).
+La tabla del final indica en qué línea está cada texto.
+
+  - {0}, {1}... se sustituyen por datos (DNI, nombre, número...). Se pueden
+    mover de sitio dentro de la frase, pero no borrar.
+  - \n es un salto de línea dentro del mensaje.
+  - No añada ni borre líneas dentro del bloque de textos: los textos se
+    identifican por su posición.
+
+
+2. AÑADIR UN IDIOMA (ejemplo: francés)
+-------------------------------------
+  a) Copie el bloque completo del inglés: desde la línea "en" hasta la
+     última ruta de imagen (./img/portada_en.png), y péguelo al final.
+  b) En la copia, cambie "en" por el código de 2 letras: "fr".
+  c) Traduzca las 87 líneas de texto. La primera es el nombre del idioma
+     tal como saldrá en el menú Idioma (Français).
+  d) Ponga dos imágenes en img/ (por ejemplo bandera_fr.png y
+     portada_fr.png) y cambie las dos rutas del final del bloque:
+         ./img/bandera_fr.png      <- bandera
+         ./img/portada_fr.png      <- imagen internacionalizada
+  e) (Opcional) cambie el número de idiomas de la primera línea (2 -> 3).
+     Si se le olvida, el programa funciona igual.
+  f) Idioma > Recargar fichero de idiomas. Aparece "Français" en el menú.
+
+  Si la traducción está incompleta (menos de 87 textos, cambiando también
+  el número que hay justo debajo del código del idioma), los textos que falten
+  se muestran en el primer idioma del fichero y el programa avisa.
+
+
+3. QUITAR UN IDIOMA
+-------------------
+Borre su bloque completo (desde su código de 2 letras hasta su última ruta
+de imagen) y, opcionalmente, baje el número de la primera línea. Recargue
+o reinicie. Si era el idioma activo, se pasa al primero del fichero.
+El primer idioma del fichero es el de respaldo: conviene que esté completo.
+
+
+4. MODIFICAR LOS DATOS (tecnicos.tsv)
+-------------------------------------
+Una línea por técnico con 3 campos separados por TABULADOR:
+
+  dni<TAB>nombre<TAB>telefono
+
+  - dni: 8 números + letra correcta (12345678Z) o NIE (X1234567L).
+  - nombre: letras, espacios, guiones, apóstrofos y puntos.
+  - telefono: 9 cifras, con prefijo opcional (+34600123456).
+  - La primera línea (cabecera) es opcional.
+
+Se puede editar con cualquier editor de texto o con Excel / LibreOffice
+Calc (guardando como "Texto delimitado por tabulaciones", UTF-8).
+
+IMPORTANTE: al salir, el programa sobrescribe tecnicos.tsv con los datos
+que tiene en memoria. Si edita el fichero con el programa abierto, use
+Archivo > Recargar datos del fichero antes de seguir trabajando, o cierre
+el programa antes de editarlo.
+
+Las líneas incorrectas no se cargan; el programa indica el número de línea
+y el motivo.
+
+
+TABLA DE TEXTOS DE idiomas.txt  (fichero tal como se entrega: es + en)
+-----------------------------------------------------------------------
+  Nº = posición del texto dentro del bloque de cada idioma (empieza en 0).
+  Si añade o quita idiomas antes del inglés, la línea del inglés cambia;
+  la posición (Nº) no cambia nunca.
+
+  Nº  Línea es  Línea en   Clave                        Texto en español
+    0       4      96   NOMBRE_IDIOMA                Español
+    1       5      97   APP_TITULO                   Gestión de Técnicos
+    2       6      98   MENU_ARCHIVO                 Archivo
+    3       7      99   MENU_GUARDAR                 Guardar datos
+    4       8     100   MENU_SALIR                   Salir
+    5       9     101   MENU_TECNICOS                Técnicos
+    6      10     102   MENU_ALTA                    Alta de técnico...
+    7      11     103   MENU_BAJA                    Baja de técnico...
+    8      12     104   MENU_CONSULTA                Consulta de técnico...
+    9      13     105   MENU_MODIFICACION            Modificación de técnico...
+   10      14     106   MENU_LISTADO                 Listado de técnicos...
+   11      15     107   MENU_IDIOMA                  Idioma
+   12      16     108   MENU_RECARGAR                Recargar fichero de idiomas
+   13      17     109   MENU_AYUDA                   Ayuda
+   14      18     110   MENU_ACERCA                  Acerca de...
+   15      19     111   CAMPO_DNI                    DNI:
+   16      20     112   CAMPO_NOMBRE                 Nombre:
+   17      21     113   CAMPO_TELEFONO               Teléfono:
+   18      22     114   COL_DNI                      DNI
+   19      23     115   COL_NOMBRE                   Nombre
+   20      24     116   COL_TELEFONO                 Teléfono
+   21      25     117   BTN_ACEPTAR                  Aceptar
+   22      26     118   BTN_CANCELAR                 Cancelar
+   23      27     119   BTN_BUSCAR                   Buscar
+   24      28     120   BTN_ELIMINAR                 Eliminar
+   25      29     121   BTN_GUARDAR                  Guardar cambios
+   26      30     122   BTN_CERRAR                   Cerrar
+   27      31     123   BTN_SI                       Sí
+   28      32     124   BTN_NO                       No
+   29      33     125   TIT_ALTA                     Alta de técnico
+   30      34     126   TIT_BAJA                     Baja de técnico
+   31      35     127   TIT_CONSULTA                 Consulta de técnico
+   32      36     128   TIT_FICHA                    Ficha del técnico
+   33      37     129   TIT_MODIFICACION             Modificación de técnico
+   34      38     130   TIT_LISTADO                  Listado de técnicos
+   35      39     131   TIT_ERROR                    Error
+   36      40     132   TIT_INFO                     Información
+   37      41     133   TIT_CONFIRMAR                Confirmación
+   38      42     134   TIT_AVISO                    Aviso
+   39      43     135   TIT_ACERCA                   Acerca de Gestión de Técnicos
+   40      44     136   INSTR_ALTA                   Introduzca los datos del nuevo técnico.
+   41      45     137   INSTR_BAJA                   Introduzca el DNI del técnico que desea dar de baja.
+   42      46     138   INSTR_CONSULTA               Introduzca el DNI del técnico que desea consultar.
+   43      47     139   INSTR_MODIFICACION           Introduzca el DNI del técnico y pulse Buscar.
+   44      48     140   INSTR_MODIFICACION_2         Modifique los datos y pulse Guardar cambios.
+   45      49     141   FILTRO                       Filtrar:
+   46      50     142   ESTADO_REGISTROS             Técnicos registrados: {0}
+   47      51     143   ESTADO_IDIOMA                Idioma: {0}
+   48      52     144   ESTADO_LISTADO               Mostrando {0} de {1} técnicos
+   49      53     145   MSG_ALTA_OK                  Se ha dado de alta al técnico {0} (DNI {1}).
+   50      54     146   MSG_BAJA_OK                  Se ha dado de baja al técnico {0} (DNI {1}).
+   51      55     147   MSG_MOD_OK                   Se han guardado los cambios del técnico con DNI {0}.
+   52      56     148   MSG_SIN_CAMBIOS              No ha modificado ningún dato del técnico.
+   53      57     149   MSG_GUARDADO_OK              Se han guardado {0} técnicos en el fichero {1}.
+   54      58     150   MSG_CONFIRMAR_BAJA           ¿Seguro que desea dar de baja al técnico {0} (DNI {1})?\nEsta operación no se puede deshacer.
+   55      59     151   MSG_SALIR_SIN_GUARDAR        ¿Desea salir de todos modos? Se perderán los cambios realizados.
+   56      60     152   MSG_IDIOMAS_RECARGADOS       Se han cargado {0} idiomas del fichero {1}.
+   57      61     153   MSG_ACERCA                   Gestión de Técnicos, versión 1.0\nPráctica 4 de Interacción Persona-Ordenador: Internacionalización.\nAplicación nº 45: técnicos (DNI, nombre y teléfono).\nIdiomas disponibles: {0}
+   58      62     154   ERR_DNI_VACIO                El campo DNI es obligatorio.
+   59      63     155   ERR_DNI_FORMATO              El DNI «{0}» no tiene un formato válido: debe tener 8 dígitos y una letra (por ejemplo, 12345678Z) o, si es un NIE, una letra X, Y o Z, 7 dígitos y una letra.
+   60      64     156   ERR_DNI_LETRA                La letra del DNI «{0}» no es correcta: para el número {1} la letra debe ser {2}.
+   61      65     157   ERR_DNI_DUPLICADO            Ya existe un técnico con el DNI {0}.
+   62      66     158   ERR_DNI_NO_EXISTE            No existe ningún técnico con el DNI {0}.
+   63      67     159   ERR_NOMBRE_VACIO             El campo Nombre es obligatorio.
+   64      68     160   ERR_NOMBRE_FORMATO           El nombre «{0}» contiene caracteres no permitidos: sólo se admiten letras, espacios, guiones, apóstrofos y puntos.
+   65      69     161   ERR_NOMBRE_LARGO             El nombre no puede tener más de {0} caracteres (tiene {1}).
+   66      70     162   ERR_TEL_VACIO                El campo Teléfono es obligatorio.
+   67      71     163   ERR_TEL_FORMATO              El teléfono «{0}» no es válido: debe tener 9 dígitos, opcionalmente precedidos de un prefijo internacional (por ejemplo, +34 600123456).
+   68      72     164   ERR_DATOS_NO_EXISTE          No se ha encontrado el fichero de datos {0}. La aplicación empezará sin técnicos y el fichero se creará al salir.
+   69      73     165   ERR_DATOS_LEER               No se ha podido leer el fichero de datos {0}: {1}
+   70      74     166   ERR_DATOS_LINEAS             Se han ignorado {0} líneas incorrectas del fichero de datos (no se volverán a guardar):\n{1}
+   71      75     167   ERR_LINEA                    Línea {0}: {1}
+   72      76     168   ERR_LINEA_CAMPOS             se esperaban 3 campos separados por tabuladores y hay {0}.
+   73      77     169   ERR_GUARDAR                  No se ha podido guardar el fichero de datos {0}: {1}
+   74      78     170   ERR_IMAGEN                   No se encuentra la imagen {0} indicada en el fichero de idiomas.
+   75      79     171   ERR_IDIOMAS                  Error en el fichero de idiomas {0}: {1}
+   76      80     172   ERR_IDIOMAS_NO_EXISTE        el fichero no existe o no se puede leer ({0}).
+   77      81     173   ERR_IDIOMAS_NUMERO           en la línea {0} se esperaba un número y se ha encontrado «{1}».
+   78      82     174   ERR_IDIOMAS_CODIGO           en la línea {0}, «{1}» no es un código de idioma de 2 letras.
+   79      83     175   ERR_IDIOMAS_DUPLICADO        en la línea {0}, el idioma «{1}» está repetido.
+   80      84     176   ERR_IDIOMAS_FIN              el fichero termina antes de lo esperado (línea {0}): faltan cadenas o imágenes del idioma «{1}».
+   81      85     177   ERR_IDIOMAS_VACIO            el fichero no contiene ningún idioma.
+   82      86     178   AVISO_CADENAS                El idioma «{0}» tiene {1} cadenas de texto, pero la aplicación necesita {2}. Los textos que faltan se mostrarán en {3}.
+   83      87     179   AVISO_IDIOMA_ELIMINADO       El idioma que estaba usando ya no está en el fichero de idiomas. Se usará {0}.
+   84      88     180   MENU_RECARGAR_DATOS          Recargar datos del fichero
+   85      89     181   MSG_CONFIRMAR_RECARGAR_DATOS Hay cambios sin guardar que se perderán si recarga el fichero de datos. ¿Desea recargarlo?
+   86      90     182   MSG_DATOS_RECARGADOS         Se han cargado {0} técnicos del fichero {1}.

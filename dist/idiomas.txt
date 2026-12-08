@@ -1,0 +1,185 @@
+2
+es
+87
+Español
+Gestión de Técnicos
+Archivo
+Guardar datos
+Salir
+Técnicos
+Alta de técnico...
+Baja de técnico...
+Consulta de técnico...
+Modificación de técnico...
+Listado de técnicos...
+Idioma
+Recargar fichero de idiomas
+Ayuda
+Acerca de...
+DNI:
+Nombre:
+Teléfono:
+DNI
+Nombre
+Teléfono
+Aceptar
+Cancelar
+Buscar
+Eliminar
+Guardar cambios
+Cerrar
+Sí
+No
+Alta de técnico
+Baja de técnico
+Consulta de técnico
+Ficha del técnico
+Modificación de técnico
+Listado de técnicos
+Error
+Información
+Confirmación
+Aviso
+Acerca de Gestión de Técnicos
+Introduzca los datos del nuevo técnico.
+Introduzca el DNI del técnico que desea dar de baja.
+Introduzca el DNI del técnico que desea consultar.
+Introduzca el DNI del técnico y pulse Buscar.
+Modifique los datos y pulse Guardar cambios.
+Filtrar:
+Técnicos registrados: {0}
+Idioma: {0}
+Mostrando {0} de {1} técnicos
+Se ha dado de alta al técnico {0} (DNI {1}).
+Se ha dado de baja al técnico {0} (DNI {1}).
+Se han guardado los cambios del técnico con DNI {0}.
+No ha modificado ningún dato del técnico.
+Se han guardado {0} técnicos en el fichero {1}.
+¿Seguro que desea dar de baja al técnico {0} (DNI {1})?\nEsta operación no se puede deshacer.
+¿Desea salir de todos modos? Se perderán los cambios realizados.
+Se han cargado {0} idiomas del fichero {1}.
+Gestión de Técnicos, versión 1.0\nPráctica 4 de Interacción Persona-Ordenador: Internacionalización.\nAplicación nº 45: técnicos (DNI, nombre y teléfono).\nIdiomas disponibles: {0}
+El campo DNI es obligatorio.
+El DNI «{0}» no tiene un formato válido: debe tener 8 dígitos y una letra (por ejemplo, 12345678Z) o, si es un NIE, una letra X, Y o Z, 7 dígitos y una letra.
+La letra del DNI «{0}» no es correcta: para el número {1} la letra debe ser {2}.
+Ya existe un técnico con el DNI {0}.
+No existe ningún técnico con el DNI {0}.
+El campo Nombre es obligatorio.
+El nombre «{0}» contiene caracteres no permitidos: sólo se admiten letras, espacios, guiones, apóstrofos y puntos.
+El nombre no puede tener más de {0} caracteres (tiene {1}).
+El campo Teléfono es obligatorio.
+El teléfono «{0}» no es válido: debe tener 9 dígitos, opcionalmente precedidos de un prefijo internacional (por ejemplo, +34 600123456).
+No se ha encontrado el fichero de datos {0}. La aplicación empezará sin técnicos y el fichero se creará al salir.
+No se ha podido leer el fichero de datos {0}: {1}
+Se han ignorado {0} líneas incorrectas del fichero de datos (no se volverán a guardar):\n{1}
+Línea {0}: {1}
+se esperaban 3 campos separados por tabuladores y hay {0}.
+No se ha podido guardar el fichero de datos {0}: {1}
+No se encuentra la imagen {0} indicada en el fichero de idiomas.
+Error en el fichero de idiomas {0}: {1}
+el fichero no existe o no se puede leer ({0}).
+en la línea {0} se esperaba un número y se ha encontrado «{1}».
+en la línea {0}, «{1}» no es un código de idioma de 2 letras.
+en la línea {0}, el idioma «{1}» está repetido.
+el fichero termina antes de lo esperado (línea {0}): faltan cadenas o imágenes del idioma «{1}».
+el fichero no contiene ningún idioma.
+El idioma «{0}» tiene {1} cadenas de texto, pero la aplicación necesita {2}. Los textos que faltan se mostrarán en {3}.
+El idioma que estaba usando ya no está en el fichero de idiomas. Se usará {0}.
+Recargar datos del fichero
+Hay cambios sin guardar que se perderán si recarga el fichero de datos. ¿Desea recargarlo?
+Se han cargado {0} técnicos del fichero {1}.
+2
+./img/bandera_es.png
+./img/portada_es.png
+en
+87
+English
+Technician Management
+File
+Save data
+Exit
+Technicians
+Add technician...
+Remove technician...
+Look up technician...
+Edit technician...
+Technician list...
+Language
+Reload language file
+Help
+About...
+ID number (DNI):
+Name:
+Phone:
+ID number
+Name
+Phone
+OK
+Cancel
+Search
+Remove
+Save changes
+Close
+Yes
+No
+Add technician
+Remove technician
+Look up technician
+Technician details
+Edit technician
+Technician list
+Error
+Information
+Confirmation
+Warning
+About Technician Management
+Enter the details of the new technician.
+Enter the ID number of the technician to remove.
+Enter the ID number of the technician to look up.
+Enter the technician's ID number and press Search.
+Change the details and press Save changes.
+Filter:
+Registered technicians: {0}
+Language: {0}
+Showing {0} of {1} technicians
+Technician {0} (ID {1}) has been added.
+Technician {0} (ID {1}) has been removed.
+The changes to the technician with ID {0} have been saved.
+You have not changed any of the technician's details.
+{0} technicians have been saved to the file {1}.
+Are you sure you want to remove technician {0} (ID {1})?\nThis cannot be undone.
+Do you want to exit anyway? Your changes will be lost.
+{0} languages have been loaded from the file {1}.
+Technician Management, version 1.0\nHuman-Computer Interaction, lab 4: Internationalisation.\nApplication no. 45: technicians (ID number, name and phone).\nAvailable languages: {0}
+The ID number field is required.
+The ID number "{0}" is not valid: it must have 8 digits and a letter (for example, 12345678Z) or, for a foreigner ID (NIE), X, Y or Z followed by 7 digits and a letter.
+The letter of the ID number "{0}" is wrong: for the number {1} the letter must be {2}.
+A technician with ID number {0} already exists.
+There is no technician with ID number {0}.
+The Name field is required.
+The name "{0}" contains characters that are not allowed: only letters, spaces, hyphens, apostrophes and full stops are accepted.
+The name cannot be longer than {0} characters (it has {1}).
+The Phone field is required.
+The phone number "{0}" is not valid: it must have 9 digits, optionally preceded by an international prefix (for example, +34 600123456).
+The data file {0} was not found. The application will start with no technicians and the file will be created on exit.
+The data file {0} could not be read: {1}
+{0} incorrect lines of the data file have been ignored (they will not be saved again):\n{1}
+Line {0}: {1}
+3 tab-separated fields were expected but there are {0}.
+The data file {0} could not be saved: {1}
+The image {0} listed in the language file cannot be found.
+Error in the language file {0}: {1}
+the file does not exist or cannot be read ({0}).
+a number was expected on line {0} but "{1}" was found.
+on line {0}, "{1}" is not a 2-letter language code.
+on line {0}, the language "{1}" appears twice.
+the file ends too early (line {0}): strings or images of the language "{1}" are missing.
+the file does not contain any language.
+The language "{0}" has {1} text strings but the application needs {2}. The missing texts will be shown in {3}.
+The language you were using is no longer in the language file. {0} will be used instead.
+Reload data from file
+There are unsaved changes that will be lost if you reload the data file. Do you want to reload it?
+{0} technicians have been loaded from the file {1}.
+2
+./img/bandera_en.png
+./img/portada_en.png
