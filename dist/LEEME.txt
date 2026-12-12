@@ -3,7 +3,7 @@ GESTIÓN DE TÉCNICOS - Práctica 4 IPO (aplicación nº 45)
 
 EJECUTAR
   java -jar GestionTecnicos.jar      (o doble clic en el .jar)
-  Requiere Java 11 o superior.
+  Requiere Java 8 o superior.
 
 Todo lo que se puede cambiar está en ESTA carpeta, fuera del .jar.
 Nada de lo siguiente necesita recompilar:

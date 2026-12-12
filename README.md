@@ -24,7 +24,7 @@ Java + Swing, sin bibliotecas externas. Idiomas incluidos: **español** e **ingl
 
 ## 1. Ejecutar y compilar
 
-**Ejecutar** (requiere Java 11 o superior):
+**Ejecutar** (requiere Java 8 o superior):
 
 ```sh
 cd dist

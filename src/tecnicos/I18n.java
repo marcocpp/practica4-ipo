@@ -3,6 +3,7 @@ package tecnicos;
 import java.awt.Image;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -122,7 +123,7 @@ public final class I18n {
         if (r == null) {
             return null;
         }
-        Path p = Path.of(r);
+        Path p = Paths.get(r);
         return p.isAbsolute() ? p : dirBase.resolve(p).normalize();
     }
 

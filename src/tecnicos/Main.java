@@ -5,6 +5,7 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.util.List;
 import java.util.Locale;
 import java.util.Properties;
@@ -34,7 +35,7 @@ public final class Main {
     }
 
     public static void main(String[] args) {
-        dirBase = args.length > 0 ? Path.of(args[0]).toAbsolutePath().normalize() : localizarDirBase();
+        dirBase = args.length > 0 ? Paths.get(args[0]).toAbsolutePath().normalize() : localizarDirBase();
         SwingUtilities.invokeLater(Main::arrancar);
     }
 
@@ -131,7 +132,7 @@ public final class Main {
     /** Carpeta del .jar (o del directorio de clases); si ahí no está el fichero de idiomas, la carpeta actual. */
     private static Path localizarDirBase() {
         try {
-            Path p = Path.of(Main.class.getProtectionDomain().getCodeSource().getLocation().toURI());
+            Path p = Paths.get(Main.class.getProtectionDomain().getCodeSource().getLocation().toURI());
             Path dir = Files.isDirectory(p) ? p : p.getParent();
             for (Path d = dir; d != null; d = d.getParent()) {
                 if (Files.exists(d.resolve(FICHERO_IDIOMAS))) {
@@ -144,6 +145,6 @@ public final class Main {
         } catch (Exception e) {
             // se usa la carpeta actual
         }
-        return Path.of("").toAbsolutePath();
+        return Paths.get("").toAbsolutePath();
     }
 }

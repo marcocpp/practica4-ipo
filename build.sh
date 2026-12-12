@@ -6,7 +6,7 @@ set -e
 cd "$(dirname "$0")"
 rm -rf build
 mkdir -p build/classes dist
-javac --release 11 -encoding UTF-8 -d build/classes src/tecnicos/*.java
+javac --release 8 -Xlint:-options -encoding UTF-8 -d build/classes src/tecnicos/*.java
 printf 'Main-Class: tecnicos.Main\n' > build/manifest.txt
 jar cfm dist/GestionTecnicos.jar build/manifest.txt -C build/classes .
 rm -rf build
